@@ -44,7 +44,7 @@ setuptools==84.0.0
 sympy==1.14.0
 tokenizers==0.22.2
 tqdm==4.70.0
-transformers==4.57.1
+transformers==5.25.0
 typing_extensions==4.16.0
 urllib3==2.7.0
 wcwidth==0.8.3
